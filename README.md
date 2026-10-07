@@ -1,11 +1,11 @@
 # 19. E-Commerce Storefront (.NET + React)
 
-ASP.NET Core and React TypeScript learning clone for a storefront with variants, guest carts, checkout, order history, and admin product management.
+ASP.NET Core and React TypeScript learning clone for a storefront with variants, guest carts, checkout, and order history. Admin product management is not implemented yet.
 
 ## What is inside
 
 - Minimal API showing products, variants, carts, login merge, checkout, order creation, inventory decrement, and webhook idempotency.
-- React storefront with product selection, cart summary, and admin inventory snapshot.
+- React storefront mock with product selection and cart summary (hardcoded data; it does not call the API).
 - Docs covering money handling, transactional inventory, Stripe Checkout, and webhook safety.
 
 ## Production architecture
